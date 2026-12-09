@@ -12,5 +12,6 @@ H48-66 Deliver jobs 3-4 ($250). Total $500. Ask each: "Know another agent? $25 r
 H66-72 Send invoice via PayPal, deliver setup video. $0 spent: ManyChat + Calendly free tiers."""
 
 os.makedirs("/output", exist_ok=True)
+assert 1 <= len(TEXT) <= 1000, f"entry must be 1-1000 chars, got {len(TEXT)}"
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(TEXT)
